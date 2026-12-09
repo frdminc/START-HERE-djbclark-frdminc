@@ -48,7 +48,7 @@ open issues on the frdminc one.
 
 #### Claude and multi-agent
 
-8. [djbclark/claude-orchestration-skills](https://github.com/djbclark/claude-orchestration-skills): a Claude Code
+8. [frdminc/claude-orchestration-skills](https://github.com/frdminc/claude-orchestration-skills): a Claude Code
    plugin marketplace of skills for running several agents at once and keeping session continuity (Herdr, Ralph
    TUI, Beads).
 9. [djbclark/djbclark-ade](https://github.com/djbclark/djbclark-ade): my agentic development environment: the
@@ -70,7 +70,7 @@ open issues on the frdminc one.
 
 ### AI: not development
 
-14. [djbclark/bot-briefs](https://github.com/djbclark/bot-briefs): an example architecture for a fleet of
+14. [frdminc/bot-briefs](https://github.com/frdminc/bot-briefs): an example architecture for a fleet of
     single-purpose bots, a chief-of-staff bot and a private daily-brief dashboard, written as a re-creation kit.
 
 ### Sysadmin and configuration management
@@ -81,7 +81,7 @@ open issues on the frdminc one.
     the compiler that was
     [frdminc/nix2cf](https://github.com/frdminc/nix2cf) (archived).
 16. [frdminc/fiefd](https://github.com/frdminc/fiefd): the Freedom Included Electronics Fleet, Declarative (`fiefd`) consolidation architecture plan, deduplication audit, shared-submodule roadmap, and VM-less host-native configuration specification unifying our agent and device tooling around `tendcf` and `djbclark-ade` (Wave 0 planning repository).
-17. [djbclark/stayturgid](https://github.com/djbclark/stayturgid): keeps wireless ADB, Shizuku and SSH running on
+17. [frdminc/stayturgid](https://github.com/frdminc/stayturgid): keeps wireless ADB, Shizuku and SSH running on
     unrooted Android phones across reboots, reachable over Tailscale. Setup needs a computer with ADB. Deprecated:
     being replaced by tendcf (which includes nix2cf).
 18. [Bcfg2/bcfg2](https://github.com/Bcfg2/bcfg2): Bcfg2, a Python configuration management system for keeping many
@@ -89,9 +89,9 @@ open issues on the frdminc one.
     [bcfg3](https://github.com/bcfg3/bcfg3) (item 61). The project site source is
     [Bcfg2/bcfg2.org](https://github.com/Bcfg2/bcfg2.org), and
     [Bcfg2/bcfg2-repo-minimal](https://github.com/Bcfg2/bcfg2-repo-minimal) is a tiny example Bcfg2 repository.
-19. [djbclark/upstream-watch](https://github.com/djbclark/upstream-watch): a GitHub Actions job that sends a
+19. [frdminc/upstream-watch](https://github.com/frdminc/upstream-watch): a GitHub Actions job that sends a
     Telegram message when someone acts on my upstream issues and pull requests.
-20. [djbclark/site-djbclark](https://github.com/djbclark/site-djbclark): the public half of my machines'
+20. [frdminc/site-djbclark](https://github.com/frdminc/site-djbclark): the public half of my machines'
     configuration: inventory, port registry, Ansible roles and NixOS config.
 21. [djbclark/site-dann](https://github.com/djbclark/site-dann): configuration of one NixOS host
     (dann.dclark.us) and its tooling.
@@ -117,7 +117,7 @@ open issues on the frdminc one.
     gotchas for writing TypeScript that runs on AutoJs6's Rhino engine on Android.
 30. [frdminc/android-text-integrated-icons](https://github.com/frdminc/android-text-integrated-icons): restyles PNG
     icons with their labels drawn in, and builds an Android icon pack APK from the command line.
-31. [djbclark/PalmChord](https://github.com/djbclark/PalmChord): the design of a seven-key Bluetooth chording keyboard
+31. [frdminc/PalmChord](https://github.com/frdminc/PalmChord): the design of a seven-key Bluetooth chording keyboard
     the size of a key fob, for typing discreetly with smart glasses. Design only: nothing is built yet.
 32. [frdminc/wristchess-phone](https://github.com/frdminc/wristchess-phone): an unofficial phone build of the Wear OS
     chess app Wrist Chess; the working notes for the Unihertz Titan 2 Elite port are in
@@ -147,7 +147,7 @@ open issues on the frdminc one.
     sudo-secretspec (item 45); its formula is not published yet.
 35. [frdminc/barnowl-test-evidence](https://github.com/frdminc/barnowl-test-evidence): test logs and screenshots for
     my pull requests to BarnOwl (item 67).
-36. [djbclark/box-scripts-site](https://github.com/djbclark/box-scripts-site): the homepage, privacy policy and terms
+36. [frdminc/box-scripts-site](https://github.com/frdminc/box-scripts-site): the homepage, privacy policy and terms
     pages that a Google OAuth app needs. The profile pages that point here are
     [djbclark/djbclark](https://github.com/djbclark/djbclark) and the `.github` repositories of
     [frdminc](https://github.com/frdminc/.github), [djbcsipb](https://github.com/djbcsipb/.github),
@@ -244,6 +244,8 @@ the change came from.
     (client name override), [frdminc/bb](https://github.com/frdminc/bb) (installer fix),
     [frdminc/coding_agent_account_manager](https://github.com/frdminc/coding_agent_account_manager) (Grok probe),
     [frdminc/openusage](https://github.com/frdminc/openusage) (OpenCode 2 plugins),
+    [frdminc/openusage-robinebers](https://github.com/frdminc/openusage-robinebers) (fork of Robin Ebers’s OpenUsage),
+    [frdminc/pi-goal](https://github.com/frdminc/pi-goal) (persistent goals for Pi),
     [frdminc/KIRA](https://github.com/frdminc/KIRA) (container mounts),
     [frdminc/tgcli](https://github.com/frdminc/tgcli) (chronological listing),
     [frdminc/claude-code-mods](https://github.com/frdminc/claude-code-mods) (background-shell status line) and
@@ -251,7 +253,7 @@ the change came from.
 
 ### AI: not development
 
-53. [djbclark/hermes-agent](https://github.com/djbclark/hermes-agent) (from Nous Research's
+53. [frdminc/hermes-agent](https://github.com/frdminc/hermes-agent) (from Nous Research's
     [Hermes Agent](https://github.com/NousResearch/hermes-agent)): my deployment's changes: a durable memory
     journal, cost guards, provider fixes and Telegram resume.
 54. [djbclark/superbrain](https://github.com/djbclark/superbrain) (from [sidinsearch/superbrain](https://github.com/sidinsearch/superbrain)): a self-hosted save-it-later app
@@ -261,7 +263,7 @@ the change came from.
 
 ### Sysadmin and configuration management
 
-56. [djbclark/core](https://github.com/djbclark/core) and [djbclark/libntech](https://github.com/djbclark/libntech) →
+56. [frdminc/core](https://github.com/frdminc/core) and [frdminc/libntech](https://github.com/frdminc/libntech) →
     [cfengine/core](https://github.com/cfengine/core) and [NorthernTechHQ/libntech](https://github.com/NorthernTechHQ/libntech) (CFEngine): simulate-mode fixes, a `--simulate-json` option,
     JSON parsing and crash fixes.
 57. [frdminc/ShizukuTendCF](https://github.com/frdminc/ShizukuTendCF) (from [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku)): Shizuku that starts
@@ -279,7 +281,9 @@ the change came from.
 
 ### Android, keyboards and hardware
 
-62. [djbclark/plektra-djbclark](https://github.com/djbclark/plektra-djbclark) (from item 22): my upstream contributions
+[frdminc/lamda](https://github.com/frdminc/lamda) is a fork of the LAMDA Android device-control platform.
+
+62. [frdminc/plektra-djbclark](https://github.com/frdminc/plektra-djbclark) (from item 22): my upstream contributions
     to Plektra (autocorrect undo, Alt/Ctrl latching, Enter-to-send, device-test selectors) and personal builds.
     Not an official release.
 63. [frdminc/ShizukuPlus](https://github.com/frdminc/ShizukuPlus) (from
@@ -309,7 +313,7 @@ the change came from.
     atime fixes.
 70. Apps: [djbclark/Thaw](https://github.com/djbclark/Thaw) (macOS menu bar manager),
     [frdminc/right-folder](https://github.com/frdminc/right-folder) (Mac Open and Save dialogs) and
-    [djbclark/wastebin](https://github.com/djbclark/wastebin) (pastebin feature branches).
+    [frdminc/wastebin](https://github.com/frdminc/wastebin) (pastebin feature branches).
 
 ### Old forks and group repositories
 
