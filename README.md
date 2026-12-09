@@ -51,7 +51,7 @@ open issues on the frdminc one.
 8. [frdminc/claude-orchestration-skills](https://github.com/frdminc/claude-orchestration-skills): a Claude Code
    plugin marketplace of skills for running several agents at once and keeping session continuity (Herdr, Ralph
    TUI, Beads).
-9. [djbclark/djbclark-ade](https://github.com/djbclark/djbclark-ade): my agentic development environment: the
+9. [frdminc/djbclark-ade](https://github.com/frdminc/djbclark-ade): my agentic development environment: the
    configuration, skills, hooks and routing for running Claude, Codex, Gemini and other coding agents as one
    system. The skills in item 8 are a smaller, reusable subset. It does not install as-is for anyone else; it
    shows how one person runs many AI coding agents.
