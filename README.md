@@ -138,7 +138,7 @@ open issues on the frdminc one.
       microVMs, a worked example of turning a `docker-compose.yml` into microVMs.
     - [athena-mac](https://forgejo.mit.edu/djbclark/athena-mac): MIT Kerberos tickets kept alive on a Mac, Duo-once
       ssh to Athena, and AFS lockers.
-    - The GitHub copy [djbclark/ci-image-plektra](https://github.com/djbclark/ci-image-plektra) (an Android/Gradle CI
+    - The GitHub copy [frdminc/ci-image-plektra](https://github.com/frdminc/ci-image-plektra) (an Android/Gradle CI
       image), whose canonical repository is on Forgejo.
 
 ### Other support repositories
@@ -161,7 +161,7 @@ open issues on the frdminc one.
 38. [frdminc/termim](https://github.com/frdminc/termim): a pseudo-terminal wrapper that adds input methods (compose
     key, Korean, Japanese) to any terminal program; a copy of
     its authors' original, not my own code.
-39. [djbclark/nix-globalprotect](https://github.com/djbclark/nix-globalprotect): the GitHub copy of MIT's
+39. [frdminc/nix-globalprotect](https://github.com/frdminc/nix-globalprotect): the GitHub copy of MIT's
     GlobalProtect VPN client on headless NixOS; the canonical repository is on Forgejo (see item 33).
 
 ### Historical
@@ -256,7 +256,7 @@ the change came from.
 53. [frdminc/hermes-agent](https://github.com/frdminc/hermes-agent) (from Nous Research's
     [Hermes Agent](https://github.com/NousResearch/hermes-agent)): my deployment's changes: a durable memory
     journal, cost guards, provider fixes and Telegram resume.
-54. [djbclark/superbrain](https://github.com/djbclark/superbrain) (from [sidinsearch/superbrain](https://github.com/sidinsearch/superbrain)): a self-hosted save-it-later app
+54. [frdminc/superbrain](https://github.com/frdminc/superbrain) (from [sidinsearch/superbrain](https://github.com/sidinsearch/superbrain)): a self-hosted save-it-later app
     for Instagram, YouTube and web links, with configurable categories, local-model routing and YouTube playlist
     sync added.
 55. [frdminc/VESTI](https://github.com/frdminc/VESTI) (icon fix, English README).
